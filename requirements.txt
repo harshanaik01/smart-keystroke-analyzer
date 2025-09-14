@@ -1,0 +1,6 @@
+pynput
+numpy
+scikit-learn
+joblib
+cryptography
+matplotlib
